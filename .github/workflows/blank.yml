@@ -1,0 +1,38 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+    string binaryStream;
+
+    cout << "Enter a stream of binary numbers (e.g., 101010): ";
+    cin >> binaryStream;
+
+    cout << "Processing binary stream..." << endl;
+
+    // Iterate through the binary stream
+    for (size_t i = 0; i < binaryStream.length(); i += 2) {
+        string binaryPair = binaryStream.substr(i, 3); // Read two binary digits at a time
+        
+        if (binarySet == "000") {
+            cout << binarySet << " => Black" << endl;
+        } else if (binarySet == "010") {
+            cout << binarySet << " => Red" << endl;
+        } else if (binarySet == "100") {
+            cout << binarySet << " => Green" << endl;
+        } else if (binarySet == "110") {
+            cout << binarySet << " => Blue" << endl;
+        } else if (binarySet == "001") {
+            cout << binarySet << " => Yellow" << endl;
+        } else if (binarySet == "011") {
+            cout << binarySet << " => Gray" << endl;
+        } else if (binarySet == "111") {
+            cout << binarySet << " => Orange" << endl;
+        } else {
+            cout << binarySet << " => Invalid binary pair!" << endl;
+        }
+    }
+
+    return 0;
+}
